@@ -1,0 +1,13 @@
+z_score_mad: 30
+min_volume_window: 5
+fat_finger_value: 13000
+Lead_time_end_min: 120
+exit:
+  tvwap:
+    vwap_exit_window_min: 5
+  median:
+  passive: #best bid or best ask
+  agressive: # cross the spread 
+
+Opening_fat_finger:
+  spread_change: 100

@@ -1,0 +1,7 @@
+polars
+pyyaml
+plotly
+numpy
+pyarrow
+pandas
+streamlit
